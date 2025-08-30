@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rishav Sinha - Interactive Profile</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: url('aurora.jpg') no-repeat center center fixed;
+            background-size: cover;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 700px;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 4px 24px rgba(44,62,80,0.12);
+            padding: 32px;
+            border: 2px solid #3498db;
+            position: relative;
+            overflow: hidden;
+        }
+        .container::before {
+            content: "";
+            position: absolute;
+            top: -60px; left: -60px;
+            width: 180px; height: 180px;
+            background: radial-gradient(circle, #3498db55 60%, transparent 100%);
+            z-index: 0;
+        }
+        .container::after {
+            content: "";
+            position: absolute;
+            bottom: -60px; right: -60px;
+            width: 180px; height: 180px;
+            background: radial-gradient(circle, #2ecc7055 60%, transparent 100%);
+            z-index: 0;
+        }
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid #2980b9;
+            object-fit: cover;
+            box-shadow: 0 2px 8px rgba(44,62,80,0.15);
+            display: block;
+            margin: 0 auto 16px auto;
+            background: #ecf0f1;
+            z-index: 1;
+            position: relative;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 8px;
+            z-index: 1;
+            position: relative;
+        }
+        .bio {
+            margin-bottom: 24px;
+            text-align: center;
+            z-index: 1;
+            position: relative;
+        }
+        .btn {
+            background: linear-gradient(90deg, #3498db 60%, #2ecc70 100%);
+            color: #fff;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 24px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: 500;
+            box-shadow: 0 2px 8px rgba(44,62,80,0.10);
+            transition: background 0.2s, transform 0.2s;
+            z-index: 1;
+            position: relative;
+        }
+        .btn:hover {
+            background: linear-gradient(90deg, #2980b9 60%, #27ae60 100%);
+            transform: scale(1.05);
+        }
+        .info {
+            margin-top: 20px;
+            padding: 20px;
+            background: linear-gradient(120deg, #ecf0f1 60%, #e0eafc 100%);
+            border-radius: 8px;
+            border: 2px solid #2ecc70;
+            box-shadow: 0 2px 8px rgba(44,62,80,0.08);
+            display: none;
+            z-index: 1;
+            position: relative;
+            animation: fadeIn 0.5s;
+        }
+        code {
+            display: block;
+            background: #f8f8f8;
+            border: 2px solid #3498db;
+            border-radius: 6px;
+            padding: 12px;
+            margin: 18px 0;
+            font-family: 'Fira Mono', 'Consolas', monospace;
+            color: #2c3e50;
+            font-size: 15px;
+            box-shadow: 0 2px 8px rgba(44,62,80,0.07);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .info h2 {
+            color: #27ae60;
+        }
+        .info ul {
+            list-style: none;
+            padding: 0;
+        }
+        .info li {
+            padding: 8px 0;
+            font-size: 16px;
+            border-bottom: 1px solid #dfe6e9;
+        }
+        .info li:last-child {
+            border-bottom: none;
+        }
+        .icon-btn {
+            background: none;
+            border: none;
+            padding: 0 4px;
+            cursor: pointer;
+            vertical-align: middle;
+            transition: transform 0.2s;
+        }
+        .icon-btn:hover {
+            transform: scale(1.15);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="Picture 015 copy.jpg" alt="Rishav Sinha" class="profile-img">
+        <h1>Rishav Sinha</h1>
+        <div class="bio">
+            <p>Hello! I'm Rishav Sinha, a passionate web developer and technology enthusiast. I love building interactive websites and learning new things.</p>
+        </div>
+        <button class="btn" onclick="showInfo()">Show More About Me</button>
+        <div class="info" id="info">
+            <h2>About Me</h2>
+            <ul>
+                <li><strong>Skills:</strong>  Python</li>
+                <li><strong>Interests:</strong> Coding, sleeping, art</article></li>
+                <li>
+                    <strong>Contact:</strong>
+                    <button class="icon-btn" onclick="window.location.href='mailto:rishav00908@gmail.com'" title="Send Email">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="12" fill="#3498db"/><path d="M6 8l6 5 6-5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="6" y="8" width="12" height="8" rx="2" stroke="#fff" stroke-width="2"/></svg>
+                    </button>
+                    <span style="margin-left:8px;">rishav00908@gmail.com</span>
+                </li>
+                <li>
+                    <strong>GitHub:</strong>
+                    <button class="icon-btn" onclick="window.open('https://github.com/rishav00908', '_blank')" title="Visit GitHub">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="12" fill="#24292f"/><path d="M12 2C6.477 2 2 6.484 2 12.012c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.004.07 1.532 1.032 1.532 1.032.892 1.53 2.341 1.088 2.91.832.091-.646.35-1.088.636-1.34-2.221-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.254-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.295 2.748-1.025 2.748-1.025.546 1.378.202 2.396.1 2.65.64.7 1.028 1.595 1.028 2.688 0 3.847-2.337 4.695-4.566 4.944.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.579.688.481C19.138 20.19 22 16.436 22 12.012 22 6.484 17.523 2 12 2z" fill="#fff"/></svg>
+                    </button>
+                    <span style="margin-left:8px;">https://github.com/Rishav0207</span>
+                </li>
+            </ul>
+            <div style="margin-top:16px; text-align:center;">
+                <svg width="80" height="80" viewBox="0 0 80 80">
+                    <circle cx="40" cy="40" r="35" fill="#3498db22" stroke="#3498db" stroke-width="4" />
+                    <text x="40" y="48" text-anchor="middle" font-size="24" fill="#2ecc70" font-family="Arial">RS</text>
+                </svg>
+            </div>
+        </div>
+    </div>
+    <script>
+        function showInfo() {
+            var info = document.getElementById('info');
+            if (info.style.display === 'none' || info.style.display === '') {
+                info.style.display = 'block';
+                info.style.animation = 'fadeIn 0.5s';
+            } else {
+                info.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>
